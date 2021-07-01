@@ -1,0 +1,1 @@
+©2012-2021 [GetFire.net](https://www.getfire.net)
