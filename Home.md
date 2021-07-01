@@ -4,7 +4,7 @@
 
 _Choose a page for more information!_
 
-Visit the [GetFire.net Chat Applet](https://github.com/get-fire/getfire-pub/)
+Learn how to use the [GetFire.net Chat Applet](https://github.com/get-fire/getfire-pub/)
 
 # GetFire Home
 
