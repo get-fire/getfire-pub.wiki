@@ -8,6 +8,8 @@
 
 Personal and secure!
 
+Either participant is able to permanently erase the chat log.
+
 
 ***
 **They're everywhere.**
