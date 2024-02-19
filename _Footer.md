@@ -1,1 +1,1 @@
-©2012-2023 [GetFire.net](https://www.getfire.net)
+©2012-2024 [GetFire.net](https://www.getfire.net)
