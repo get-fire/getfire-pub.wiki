@@ -1,4 +1,4 @@
-# Complete Web Suite
+# Complete ft7 Web Suite
 
 
 ## GetFire.net
