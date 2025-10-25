@@ -1,10 +1,11 @@
-Audio Vibration* Notification*
+# GetFire Device Settings
 
-Chroma
-Flair
-Atlas
-Texture
-Theme
+Notification and interface customizations.
 
-*device mode
-*device 
+
+### Detail
+
+Per device.
+
+***
+**📱🤳📲🤙**
