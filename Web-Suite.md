@@ -1,4 +1,4 @@
-# Complete ftxx Web Suite
+# Complete Ftxx Web Suite
 
 
 ## GetFire.net
