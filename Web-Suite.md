@@ -1,4 +1,4 @@
-# Complete ft7 Web Suite
+# Complete ftxx Web Suite
 
 
 ## GetFire.net
@@ -18,7 +18,7 @@ Interactive and Innovative
 
 ## Aether.garden
 
-Cutting-edge and Theoretical
+Theoretical
 
 
 ## OpenDios.org
@@ -31,6 +31,6 @@ Cultural and Archival
 Communal and Social
 
 
-## LittleDignity.com
+## TheSeventhApp.com
 
-Personal and Commercial
+Neat or Useful
